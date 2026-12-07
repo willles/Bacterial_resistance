@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_gent_program",
+  "source_file": "Gent_Program.sas",
+  "notes": "PROC MEANS, SGPLOT vbar, SORT and PRINT BY org from Gent_Program.sas, byte-identical; autoexec builds a 13-row work.import1 stand-in (org, susceptible, intermediate, resistant).",
+  "source_blob_sha": "3f9a42b32bec23f63c52c794abe329d351985b68",
+  "source_commit": "0de7532eba16eb08acc47eeb669289da10ef18f2"
+}

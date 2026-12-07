@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-07T05:52:10.375187Z",
+  "_captured_run_id": "r_4f615a0481c44de1a0c72ce4738fae6a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.IMPORT1 has 13 observations and 4 variables.",
+    "NOTE: The data set WORK.SORTTEMP has 13 observations and 4 variables.",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
